@@ -1,0 +1,86 @@
+body::selection{
+    cursor: pointer;
+}
+
+.back {
+background-color: hsl(0, 0%, 8%);
+
+}
+.cadr {
+    background-color: hsl(0, 0%, 12%) ;
+    margin-left: 550px;
+    margin-right: 550px;
+    margin-top: 80px;
+    border-radius: 20px;
+    margin-bottom: 60pxpx;
+}
+.align{
+    text-align: center;
+}
+.image {
+    border-radius: 150px;
+    width: 100px;
+    padding: 20px;
+}
+    
+.prof {
+    color:white ;
+    position: relative;
+    bottom: 20px;
+}
+.where{
+    color:  hsl(75, 94%, 57%);
+    font-size: 14px;
+    position: relative;
+    bottom: 30px;
+}
+.bio{
+  color: hsla(0, 6%, 83%, 0.8) ;
+  position: relative;
+  bottom: 60px;
+}
+.link{
+    position:relative;
+    bottom: 55px;
+    color: white;
+   
+    
+}
+input{
+    color: white;
+    background-color: hsl(0, 0%, 20%);
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+#Instagram{
+    padding-left: 86px;
+    padding-right: 86px;
+
+}
+#git{
+    padding-left: 93px;
+    padding-right:93px;
+}
+#linkd{
+    padding-left:90px ;
+    padding-right:90px ;
+}
+#Twitter{
+    padding-left:96px;
+    padding-right:96px ;
+}
+
+
+input:hover{
+   background-color:hsl(75, 87%, 52%); 
+   font-weight: bold;
+   transition: 0.3s;
+   color: black;
+}
+#front{
+    padding-left: 70px;
+    padding-right: 70px;
+}
